@@ -1,4 +1,3 @@
-Welcome to the TFCAutoForging wiki!
 # How to Customize the Image Display for Forging Guidance?
 
 First, please research how to create resource packs on your own.
