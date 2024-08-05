@@ -1,5 +1,3 @@
-# How to Customize the Image Display for Forging Guidance?
-
 First, please research how to create resource packs on your own.
 
 The modifiable resource file is located at `assets/tfcaf/textures/gui/...` and is named "highlight_step.png".
